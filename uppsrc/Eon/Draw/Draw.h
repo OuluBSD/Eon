@@ -3,6 +3,7 @@
 
 #include <Draw/Draw.h>
 #include <Draw/Extensions/Extensions.h>
+#include <Draw/ProgDraw/ProgDraw.h>
 #include <Eon/Ecs/Ecs.h>
 #include <api/Graphics/Graphics.h>
 #ifdef flagHAL
@@ -19,8 +20,6 @@ void ForceLinkDraw();
 void ForceLinkDrawLocal();
 
 #include "GEnums.h"
-#include "ProgPainter.h"
-#include "ProgDraw.h"
 #include "Rendering.h"
 #include "Camera.h"
 #include "Model.h"
@@ -37,7 +36,5 @@ void ForceLinkDrawLocal();
 #include "Prefabs.h"
 
 END_UPP_NAMESPACE
-
-#define PROGDRAW_DEFINED 1
 
 #endif

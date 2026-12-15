@@ -12,6 +12,7 @@ acceptflags
 uses
 	Eon,
 	Draw/Extensions,
+	Draw/ProgDraw,
 	api/Graphics;
 
 file
@@ -22,10 +23,6 @@ file
 	Graphics.cpp,
 	ModelCache.h,
 	ModelCache.cpp,
-	ProgDraw.h,
-	ProgDraw.cpp,
-	ProgPainter.h,
-	ProgPainter.cpp,
 	Rendering.h,
 	Rendering.cpp,
 	Camera.h,
