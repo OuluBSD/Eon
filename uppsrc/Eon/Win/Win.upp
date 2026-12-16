@@ -4,7 +4,7 @@ noblitz;
 
 uses
 	plugin/DirectXTK,
-	Vfs/Ecs,
+	Ecs,
 	plugin/stb,
 	plugin/tiny_gltf;
 

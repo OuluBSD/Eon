@@ -57,8 +57,8 @@
  #include <CtrlLib/Eon/Eon.h>
  #include <Eon/Ecs/CommonComponents.h>
  #include <Painter/Painter.h>
- #include <Vfs/Ecs/Component.h>
- #include <Vfs/Ecs/Entity.h>
+ #include <Ecs/Component.h>
+ #include <Ecs/Entity.h>
  #include <Geometry/GeomEvent.h>
  #include <CtrlLib/Eon/Eon.h>
 #endif

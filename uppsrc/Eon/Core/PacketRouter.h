@@ -2,7 +2,7 @@
 #define _Eon_Core_PacketRouter_h_
 
 #include <Core/Core.h>
-#include <Vfs/Ecs/Ecs.h>
+#include <Ecs/Ecs.h>
 
 
 NAMESPACE_UPP

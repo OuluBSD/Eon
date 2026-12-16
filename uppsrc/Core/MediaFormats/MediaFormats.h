@@ -3,7 +3,7 @@
 
 #include <Core/Core.h>
 #include <Core/EcsFoundation/EcsFoundation.h>
-#include <Vfs/Ecs/Ecs.h>
+#include <Ecs/Ecs.h>
 
 #include "Audio.h"
 

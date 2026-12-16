@@ -1,5 +1,5 @@
 #include "EcsEngine.h"
-#include <Vfs/Ecs/Ecs.h>
+#include <Ecs/Ecs.h>
 
 NAMESPACE_UPP
 

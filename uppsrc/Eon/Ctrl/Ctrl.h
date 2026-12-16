@@ -2,7 +2,7 @@
 #define _Eon_Ctrl_Ctrl_h_
 
 #include <Eon/Lib/Lib.h>
-#include <Vfs/Ecs/Ecs.h>
+#include <Ecs/Ecs.h>
 #include <DesktopSuite/Factory.h>
 
 #ifndef flagGUI

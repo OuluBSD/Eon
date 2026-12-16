@@ -2,7 +2,7 @@
 #define _Eon_Script_Script_h_
 
 #include <Vfs/Vfs.h>
-#include <Vfs/Ecs/Ecs.h>
+#include <Ecs/Ecs.h>
 #include <Core/EcsEngine/EcsEngine.h>
 #include <Eon/Core/Core.h>
 #include <Eon/Compiler/Compiler.h>

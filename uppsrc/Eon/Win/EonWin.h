@@ -79,7 +79,7 @@
 #include <winrt/Windows.UI.Core.h>
 #include <winrt/Windows.UI.Input.Spatial.h>
 
-#include <Vfs/Ecs/Ecs.h>
+#include <Ecs/Ecs.h>
 
 using namespace Upp;
 
