@@ -1,0 +1,5 @@
+Resolved Packages (2 total, compile order):
+  [1] Core -> /musiikki/active/sblo/Dev/BazaarCore/staged/uppsrc/Core/Core.upp
+  [2] EonApiEditor -> /home/sblo/OuluBSD/Eon/uppsrc/EonApiEditor/EonApiEditor.upp
+      uses: Core
+old_rc=0

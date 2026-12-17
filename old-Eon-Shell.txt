@@ -1,0 +1,84 @@
+Notice: Circular package dependencies detected:
+  * Circular dependency detected: Shell -> Eon/Ecs -> Eon/Script -> Vfs -> Vfs/Analysis -> Vfs
+  * Circular dependency detected: Shell -> Eon/Ecs -> Eon/Script -> Geometry -> Draw -> plugin/png -> Draw
+
+Resolved Packages (45 total, compile order):
+  [1] Core -> /musiikki/active/sblo/Dev/BazaarCore/staged/uppsrc/Core/Core.upp
+  [2] Core/MetaTraits (NOT FOUND)
+  [3] Core/ProcessUtil (NOT FOUND)
+  [4] Core/DataStructures (NOT FOUND)
+  [5] Vfs/Core -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Core/Core.upp
+      uses: Core, Core/MetaTraits, Core/ProcessUtil, Core/DataStructures
+  [6] Core/Ext (NOT FOUND)
+  [7] Core/EcsFoundation (NOT FOUND)
+  [8] Core/EcsEngine -> /home/sblo/OuluBSD/Eon/uppsrc/Core/EcsEngine/EcsEngine.upp
+      uses: Core, Core/EcsFoundation
+  [9] Core/EcsDataflow -> /home/sblo/OuluBSD/Eon/uppsrc/Core/EcsDataflow/EcsDataflow.upp
+      uses: Core, Core/EcsFoundation
+  [10] Core/MediaFormats -> /home/sblo/OuluBSD/Eon/uppsrc/Core/MediaFormats/MediaFormats.upp
+      uses: Core
+  [11] Ecs -> /home/sblo/OuluBSD/Eon/uppsrc/Ecs/Ecs.upp
+      uses: Core, Core/Ext, Core/EcsFoundation, Core/EcsEngine, Core/EcsDataflow, Core/MediaFormats, Vfs/Core
+  [12] Eon/Core -> /home/sblo/OuluBSD/Eon/uppsrc/Eon/Core/Core.upp
+      uses: Vfs/Core, Ecs
+  [13] Esc -> /musiikki/active/sblo/Dev/BazaarCore/staged/uppsrc/Esc/Esc.upp
+      uses: Core
+  [14] Eon/Compiler -> /home/sblo/OuluBSD/Eon/uppsrc/Eon/Compiler/Compiler.upp
+      uses: Core, Vfs/Core, Esc
+  [15] Vfs/Overlay -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Overlay/Overlay.upp
+      uses: Core, Vfs/Core
+  [16] Vfs/Storage -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Storage/Storage.upp
+      uses: Core, Vfs/Core, Vfs/Overlay
+  [17] Vfs/Dataset -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Dataset/Dataset.upp
+      uses: Core, Vfs/Core
+  [18] Vfs/Solver -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Solver/Solver.upp
+      uses: Core, Vfs/Dataset
+  [19] Vfs/Meta -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Meta/Meta.upp
+      uses: Core, Vfs/Core
+  [20] Vfs/Analysis -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Analysis/Analysis.upp
+      uses: Vfs
+  [21] Vfs/Runtime -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Runtime/Runtime.upp
+      uses: Vfs/Solver, Vfs/Meta, Vfs/Analysis
+  [22] Vfs/Shell -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Shell/Shell.upp
+      uses: Vfs/Core
+  [23] Vfs -> /home/sblo/OuluBSD/VFS/uppsrc/Vfs/Vfs.upp
+      uses: Vfs/Core, Vfs/Overlay, Vfs/Storage, Vfs/Dataset, Vfs/Solver, Vfs/Meta, Vfs/Analysis, Vfs/Runtime, Vfs/Shell
+  [24] plugin/Eigen -> /home/sblo/OuluBSD/UppGeometry/uppsrc/plugin/Eigen/Eigen.upp
+      uses: Core
+  [25] plugin/mikktspace -> /home/sblo/OuluBSD/UppGeometry/uppsrc/plugin/mikktspace/mikktspace.upp
+  [26] plugin/png -> /musiikki/active/sblo/Dev/BazaarCore/staged/uppsrc/plugin/png/png.upp
+      uses: Core, Draw
+  [27] Draw -> /musiikki/active/sblo/Dev/BazaarCore/staged/uppsrc/Draw/Draw.upp
+      uses: Core, plugin/png
+  [28] Draw/Extensions -> /home/sblo/OuluBSD/UppGeometry/uppsrc/Draw/Extensions/Extensions.upp
+  [29] Core/Cuboid -> /home/sblo/OuluBSD/UppGeometry/uppsrc/Core/Cuboid/Cuboid.upp
+      uses: Core, Core/Ext
+  [30] plugin/modernjson -> /home/sblo/OuluBSD/UppGeometry/uppsrc/plugin/modernjson/modernjson.upp
+  [31] plugin/stb -> /home/sblo/OuluBSD/UppGeometry/uppsrc/plugin/stb/stb.upp
+  [32] plugin/tiny_gltf -> /home/sblo/OuluBSD/UppGeometry/uppsrc/plugin/tiny_gltf/tiny_gltf.upp
+      uses: plugin/modernjson, plugin/stb
+  [33] Geometry -> /home/sblo/OuluBSD/UppGeometry/uppsrc/Geometry/Geometry.upp
+      uses: plugin/Eigen, plugin/mikktspace, Draw, Draw/Extensions, Core/Cuboid, plugin/tiny_gltf
+  [34] ByteVM/Ir -> /home/sblo/OuluBSD/SoftScript/uppsrc/ByteVM/Ir/Ir.upp
+      uses: Core
+  [35] Core/TextParsing (NOT FOUND)
+  [36] ByteVM/Python -> /home/sblo/OuluBSD/SoftScript/uppsrc/ByteVM/Python/Python.upp
+      uses: Core, Core/TextParsing, ByteVM/Ir
+  [37] ByteVM/EcmaScript -> /home/sblo/OuluBSD/SoftScript/uppsrc/ByteVM/EcmaScript/EcmaScript.upp
+      uses: Core, Core/TextParsing
+  [38] ByteVM/Lex -> /home/sblo/OuluBSD/SoftScript/uppsrc/ByteVM/Lex/Lex.upp
+      uses: Core
+  [39] ByteVM/VisualBasic -> /home/sblo/OuluBSD/SoftScript/uppsrc/ByteVM/VisualBasic/VisualBasic.upp
+      uses: Core, ByteVM/Lex, ByteVM/Ir
+  [40] ByteVM -> /home/sblo/OuluBSD/SoftScript/uppsrc/ByteVM/ByteVM.upp
+      uses: ByteVM/Ir, ByteVM/Python, ByteVM/EcmaScript, ByteVM/Lex, ByteVM/VisualBasic
+  [41] Eon/Script -> /home/sblo/OuluBSD/Eon/uppsrc/Eon/Script/Script.upp
+      uses: Eon/Core, Eon/Compiler, Vfs, Geometry, Esc, ByteVM
+  [42] plugin/enet (NOT FOUND)
+  [43] Eon/Ecs -> /home/sblo/OuluBSD/Eon/uppsrc/Eon/Ecs/Ecs.upp
+      uses: Eon/Core, Eon/Script, Vfs, Geometry, plugin/enet
+  [44] Eon/Interaction -> /home/sblo/OuluBSD/Eon/uppsrc/Eon/Interaction/Interaction.upp
+      uses: Eon/Core, Eon/Ecs, Vfs, Geometry
+  [45] Shell -> /home/sblo/OuluBSD/Eon/uppsrc/Shell/Shell.upp
+      uses: Eon/Core, Eon/Ecs, Eon/Compiler, Eon/Script, Eon/Interaction
+old_rc=0
